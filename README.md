@@ -1,6 +1,6 @@
 # SeminarKu - Manajemen Event & Tiket Seminar
 
-## Identitas Proyek
+## Identitas Project
 - **Nama:** Faturohman
 - **NIM:** 251011700893 (Digit terakhir: **3**)
 - **Tema UAS:** SeminarKu – Manajemen Event & Tiket Seminar
